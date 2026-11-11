@@ -1,0 +1,11 @@
+Model Information:
+* title:	engine exploded view
+* source:	https://sketchfab.com/3d-models/engine-exploded-view-0a740cd20bfd4107a1e3c9fbcc5fe70b
+* author:	rondinellisophia (https://sketchfab.com/rondinellisophia)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "engine exploded view" (https://sketchfab.com/3d-models/engine-exploded-view-0a740cd20bfd4107a1e3c9fbcc5fe70b) by rondinellisophia (https://sketchfab.com/rondinellisophia) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
